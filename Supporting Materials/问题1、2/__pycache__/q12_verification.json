@@ -1,0 +1,135 @@
+{
+  "checks_passed": [
+    "empty",
+    "unbounded_wedge",
+    "unbounded_strip",
+    "segment",
+    "point",
+    "equilateral_counterexample",
+    "angle_wraparound",
+    "near_absorption"
+  ],
+  "q1": {
+    "kind": "polygon",
+    "vertices": [
+      [
+        -17.155612596462944,
+        -17.155612596462976
+      ],
+      [
+        17.145161860798435,
+        -17.754334841702622
+      ],
+      [
+        17.765156895284843,
+        17.765156895284754
+      ],
+      [
+        -17.754334841702587,
+        17.14516186079835
+      ]
+    ],
+    "diameter_m": 49.3854258237343,
+    "farthest_pair": [
+      [
+        -17.155612596462944,
+        -17.155612596462976
+      ],
+      [
+        17.765156895284843,
+        17.765156895284754
+      ]
+    ],
+    "mec_center": [
+      0.30477214941094743,
+      0.3047721494108906
+    ],
+    "mec_radius_m": 24.692712911867147,
+    "diameter_circle_covers": true,
+    "fixed_diameter_circle_max_radius_m": 24.69271291186715,
+    "clear_at_mec_guaranteed": false
+  },
+  "centerline": {
+    "midpoint_m": 752.5,
+    "half_length_m": 747.5,
+    "b_for_45_deg_m": 747.5,
+    "b_max_receiver_m": 664.2618083256029,
+    "tau_max_deg": 41.62571823706027
+  },
+  "q2": {
+    "station": [
+      0,
+      0
+    ],
+    "bearing_deg": 0,
+    "epsilon_deg": 1,
+    "coarse_cover_cells": 4624,
+    "fine_cover_cells": 45760,
+    "candidate_count": 234,
+    "safe_candidate_count": 118,
+    "best_certified_grid_angle_deg": 38.646101496020364,
+    "tau_selected_deg": 37.646101496020364,
+    "kappa_s_per_m": 0.2,
+    "selected_coarse": {
+      "point": [
+        750.0,
+        610.0
+      ],
+      "distance_upper_m": 986.5482287509593,
+      "angle_lower_deg": 37.73717260822438,
+      "surrogate_upper_m": 67.569831644092,
+      "travel_time_s": 193.34942461771124,
+      "objective_upper_s": 206.86339094652965,
+      "receiver_guaranteed": true
+    },
+    "selected_fine": {
+      "point": [
+        750.0,
+        610.0
+      ],
+      "distance_upper_m": 984.0539119817247,
+      "angle_lower_deg": 38.16303816156065,
+      "surrogate_upper_m": 66.15257849375602,
+      "travel_time_s": 193.34942461771124,
+      "objective_upper_s": 206.57994031646246,
+      "receiver_guaranteed": true
+    },
+    "kappa_sensitivity": {
+      "0.1": {
+        "point": [
+          750.0,
+          610.0
+        ],
+        "objective_s": 200.10640778212044,
+        "travel_time_s": 193.34942461771124,
+        "surrogate_upper_m": 67.569831644092
+      },
+      "0.2": {
+        "point": [
+          750.0,
+          610.0
+        ],
+        "objective_s": 206.86339094652965,
+        "travel_time_s": 193.34942461771124,
+        "surrogate_upper_m": 67.569831644092
+      },
+      "0.4": {
+        "point": [
+          750.0,
+          610.0
+        ],
+        "objective_s": 220.37735727534803,
+        "travel_time_s": 193.34942461771124,
+        "surrogate_upper_m": 67.569831644092
+      }
+    },
+    "dense_sample": {
+      "max_distance_m": 983.3008642721458,
+      "min_angle_deg": 38.30629411972588,
+      "max_surrogate_m": 65.80113044876026
+    },
+    "scope": "Finite candidate grid; sufficient conservative receiver region; linearized ranking surrogate; not a nonlinear error bound or continuous global optimum"
+  },
+  "implementation_status": "Runnable reference implementation for Q1 set classification/MEC and Q2 sufficient receiver certificate",
+  "simulator_contacted": false
+}
